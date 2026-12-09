@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2097-valid-arrangement-of-pairs](https://github.com/charanpithani-oss/dsa-java/tree/master/2097-valid-arrangement-of-pairs) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/charanpithani-oss/dsa-java/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2256-minimum-average-difference](https://github.com/charanpithani-oss/dsa-java/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/charanpithani-oss/dsa-java/tree/master/2301-match-substring-after-replacement) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/charanpithani-oss/dsa-java/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/charanpithani-oss/dsa-java/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/charanpithani-oss/dsa-java/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/charanpithani-oss/dsa-java/tree/master/0073-set-matrix-zeroes) |
 | [0268-missing-number](https://github.com/charanpithani-oss/dsa-java/tree/master/0268-missing-number) |
+| [2301-match-substring-after-replacement](https://github.com/charanpithani-oss/dsa-java/tree/master/2301-match-substring-after-replacement) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/charanpithani-oss/dsa-java/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/charanpithani-oss/dsa-java/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 ## Binary Indexed Tree
@@ -158,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0058-length-of-last-word](https://github.com/charanpithani-oss/dsa-java/tree/master/0058-length-of-last-word) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/charanpithani-oss/dsa-java/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2301-match-substring-after-replacement](https://github.com/charanpithani-oss/dsa-java/tree/master/2301-match-substring-after-replacement) |
 ## Graph Theory
 |  |
 | ------- |
@@ -190,4 +193,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/charanpithani-oss/dsa-java/tree/master/0493-reverse-pairs) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/charanpithani-oss/dsa-java/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
