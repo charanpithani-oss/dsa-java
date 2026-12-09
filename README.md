@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/charanpithani-oss/dsa-java/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/charanpithani-oss/dsa-java/tree/master/0073-set-matrix-zeroes) |
 | [0118-pascals-triangle](https://github.com/charanpithani-oss/dsa-java/tree/master/0118-pascals-triangle) |
+| [0152-maximum-product-subarray](https://github.com/charanpithani-oss/dsa-java/tree/master/0152-maximum-product-subarray) |
 | [0240-search-a-2d-matrix-ii](https://github.com/charanpithani-oss/dsa-java/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/charanpithani-oss/dsa-java/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/charanpithani-oss/dsa-java/tree/master/0283-move-zeroes) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0118-pascals-triangle](https://github.com/charanpithani-oss/dsa-java/tree/master/0118-pascals-triangle) |
+| [0152-maximum-product-subarray](https://github.com/charanpithani-oss/dsa-java/tree/master/0152-maximum-product-subarray) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/charanpithani-oss/dsa-java/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/charanpithani-oss/dsa-java/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Tree
