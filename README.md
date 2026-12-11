@@ -155,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/charanpithani-oss/dsa-java/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/charanpithani-oss/dsa-java/tree/master/0283-move-zeroes) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/charanpithani-oss/dsa-java/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3983-subsequence-after-one-replacement](https://github.com/charanpithani-oss/dsa-java/tree/master/3983-subsequence-after-one-replacement) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/charanpithani-oss/dsa-java/tree/master/0058-length-of-last-word) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/charanpithani-oss/dsa-java/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/charanpithani-oss/dsa-java/tree/master/2301-match-substring-after-replacement) |
+| [3983-subsequence-after-one-replacement](https://github.com/charanpithani-oss/dsa-java/tree/master/3983-subsequence-after-one-replacement) |
 ## Graph Theory
 |  |
 | ------- |
