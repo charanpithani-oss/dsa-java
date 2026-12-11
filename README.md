@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/charanpithani-oss/dsa-java/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/charanpithani-oss/dsa-java/tree/master/0073-set-matrix-zeroes) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/charanpithani-oss/dsa-java/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0088-merge-sorted-array](https://github.com/charanpithani-oss/dsa-java/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/charanpithani-oss/dsa-java/tree/master/0118-pascals-triangle) |
 | [0152-maximum-product-subarray](https://github.com/charanpithani-oss/dsa-java/tree/master/0152-maximum-product-subarray) |
 | [0240-search-a-2d-matrix-ii](https://github.com/charanpithani-oss/dsa-java/tree/master/0240-search-a-2d-matrix-ii) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/charanpithani-oss/dsa-java/tree/master/0088-merge-sorted-array) |
 | [0268-missing-number](https://github.com/charanpithani-oss/dsa-java/tree/master/0268-missing-number) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/charanpithani-oss/dsa-java/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/charanpithani-oss/dsa-java/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -150,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/charanpithani-oss/dsa-java/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/charanpithani-oss/dsa-java/tree/master/0283-move-zeroes) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/charanpithani-oss/dsa-java/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Bit Manipulation
