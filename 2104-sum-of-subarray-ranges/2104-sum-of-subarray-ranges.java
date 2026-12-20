@@ -1,21 +1,22 @@
 class Solution {
-    private long calc(int[] a, boolean isMax) {
-        int n = a.length;
-        int[] st = new int[n + 1];
-        int top = 0;
-        long res = 0;
-        for (int i = 0; i <= n; i++) {
-            while (top > 0 && (i == n || (isMax ? a[st[top - 1]] <= a[i] : a[st[top - 1]] >= a[i]))) {
-                int j = st[--top];
-                int left = top == 0 ? -1 : st[top - 1];
-                res += (long) a[j] * (j - left) * (i - j);
-            }
-            st[top++] = i;
-        }
-        return res;
-    }
-
     public long subArrayRanges(int[] nums) {
-        return calc(nums, true) - calc(nums, false);
+
+        long sum = 0;
+
+        for (int i = 0; i < nums.length; i++) {
+
+            int min = nums[i];
+            int max = nums[i];
+
+            for (int j = i; j < nums.length; j++) {
+
+                min = Math.min(min, nums[j]);
+                max = Math.max(max, nums[j]);
+
+                sum += (max - min);
+            }
+        }
+
+        return sum;
     }
 }
