@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/charanpithani-oss/dsa-java/tree/master/0048-rotate-image) |
 | [0268-missing-number](https://github.com/charanpithani-oss/dsa-java/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/charanpithani-oss/dsa-java/tree/master/0319-bulb-switcher) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/charanpithani-oss/dsa-java/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/charanpithani-oss/dsa-java/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3886-sum-of-sortable-integers](https://github.com/charanpithani-oss/dsa-java/tree/master/3886-sum-of-sortable-integers) |
@@ -266,4 +267,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/charanpithani-oss/dsa-java/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/charanpithani-oss/dsa-java/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
