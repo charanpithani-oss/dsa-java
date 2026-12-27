@@ -213,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0008-string-to-integer-atoi](https://github.com/charanpithani-oss/dsa-java/tree/master/0008-string-to-integer-atoi) |
 | [0058-length-of-last-word](https://github.com/charanpithani-oss/dsa-java/tree/master/0058-length-of-last-word) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/charanpithani-oss/dsa-java/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/charanpithani-oss/dsa-java/tree/master/1844-replace-all-digits-with-characters) |
