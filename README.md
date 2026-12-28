@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/charanpithani-oss/dsa-java/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/charanpithani-oss/dsa-java/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/charanpithani-oss/dsa-java/tree/master/3886-sum-of-sortable-integers) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/charanpithani-oss/dsa-java/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Binary Search
 |  |
 | ------- |
@@ -245,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/charanpithani-oss/dsa-java/tree/master/0410-split-array-largest-sum) |
 | [2256-minimum-average-difference](https://github.com/charanpithani-oss/dsa-java/tree/master/2256-minimum-average-difference) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/charanpithani-oss/dsa-java/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Merge Sort
 |  |
 | ------- |
