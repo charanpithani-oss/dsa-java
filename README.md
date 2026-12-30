@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/charanpithani-oss/dsa-java/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/charanpithani-oss/dsa-java/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/charanpithani-oss/dsa-java/tree/master/0162-find-peak-element) |
+| [0204-count-primes](https://github.com/charanpithani-oss/dsa-java/tree/master/0204-count-primes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/charanpithani-oss/dsa-java/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/charanpithani-oss/dsa-java/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/charanpithani-oss/dsa-java/tree/master/0283-move-zeroes) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/charanpithani-oss/dsa-java/tree/master/0048-rotate-image) |
+| [0204-count-primes](https://github.com/charanpithani-oss/dsa-java/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/charanpithani-oss/dsa-java/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/charanpithani-oss/dsa-java/tree/master/0319-bulb-switcher) |
 | [0507-perfect-number](https://github.com/charanpithani-oss/dsa-java/tree/master/0507-perfect-number) |
@@ -172,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/charanpithani-oss/dsa-java/tree/master/0204-count-primes) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/charanpithani-oss/dsa-java/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/charanpithani-oss/dsa-java/tree/master/3886-sum-of-sortable-integers) |
 ## Depth-First Search
@@ -304,4 +307,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/charanpithani-oss/dsa-java/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/charanpithani-oss/dsa-java/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/charanpithani-oss/dsa-java/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/charanpithani-oss/dsa-java/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/charanpithani-oss/dsa-java/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
