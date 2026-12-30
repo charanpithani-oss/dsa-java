@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/charanpithani-oss/dsa-java/tree/master/0048-rotate-image) |
 | [0268-missing-number](https://github.com/charanpithani-oss/dsa-java/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/charanpithani-oss/dsa-java/tree/master/0319-bulb-switcher) |
+| [0507-perfect-number](https://github.com/charanpithani-oss/dsa-java/tree/master/0507-perfect-number) |
 | [0672-bulb-switcher-ii](https://github.com/charanpithani-oss/dsa-java/tree/master/0672-bulb-switcher-ii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/charanpithani-oss/dsa-java/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/charanpithani-oss/dsa-java/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
